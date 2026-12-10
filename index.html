@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lentera Al-Qur'an — Murrotal Merdu + Karaoke Per Kata | Juz 30</title>
+<meta name="description" content="Murrotal merdu + karaoke per kata, Juz 30. Lentera Al-Qur'an.">
+<style>
+body { font-family: Georgia, serif; background: #0d0d0d; color: #f5e9c8; margin: 0; padding: 2rem 1.25rem; text-align: center; }
+h1 { color: #e8b64c; margin-bottom: .25rem; }
+p.sub { color: #cbbd8f; margin-top: 0; }
+a { color: #e8b64c; }
+.links { margin: 2rem 0; }
+.links a { display: inline-block; margin: .4rem; padding: .6rem 1.1rem; border: 1px solid #e8b64c; border-radius: 999px; text-decoration: none; }
+footer { margin-top: 3rem; font-size: .85rem; color: #9a8f6d; }
+#oauth { display: none; margin: 2rem auto; max-width: 560px; border: 1px solid #e8b64c; border-radius: 8px; padding: 1rem; text-align: left; word-break: break-all; }
+#oauth code { display: block; background: #1a1a1a; padding: .5rem; margin-top: .5rem; }
+</style>
+</head>
+<body>
+<h1>⭐ Lentera Al-Qur'an</h1>
+<p class="sub">Murrotal merdu + karaoke per kata | Juz 30</p>
+<p>Video murrotal Juz 30 dengan karaoke per kata — untuk didengar, diikuti, dan dihafal.</p>
+<div class="links">
+<a href="https://www.tiktok.com/@lentera.quran0">TikTok</a>
+<a href="https://www.instagram.com/lenteraquran30/">Instagram</a>
+<a href="https://www.youtube.com/@LenteraAlQuranID">YouTube</a>
+<a href="https://www.facebook.com/profile.php?id=61596955937485">Facebook</a>
+</div>
+<div id="oauth">
+<strong>Login TikTok berhasil.</strong>
+<p>Jika Anda melihat halaman ini setelah menghubungkan akun TikTok ke aplikasi Lentera Quran Uploader, otorisasi sudah diterima. Anda bisa menutup halaman ini.</p>
+<p>Kode otorisasi (hanya untuk aplikasi, jangan dibagikan):</p>
+<code id="code"></code>
+</div>
+<footer>
+<a href="/terms-of-service.html">Terms of Service</a> · <a href="/privacy-policy.html">Privacy Policy</a><br>
+Kontak: lenteraquranadi@gmail.com
+</footer>
+<script>
+(function () {
+  var q = new URLSearchParams(window.location.search);
+  var code = q.get('code');
+  if (code) {
+    document.getElementById('oauth').style.display = 'block';
+    document.getElementById('code').textContent = code;
+  }
+})();
+</script>
+</body>
+</html>
